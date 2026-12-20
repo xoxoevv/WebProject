@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memora Tours — Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Memora<br>Tours</a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="tours.html">Туры</a>
+                <a href="about.html">О компании</a>
+                <a href="contacts.html" class="active">Контакты</a>
+            </nav>
+            <a href="tours.html" class="btn btn-dark">Подобрать тур</a>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h1>Давай спланируем поездку</h1>
+            <p class="page-sub">Расскажи, о каком путешествии мечтаешь — мы поможем с выбором.</p>
+
+            <div class="contacts-layout">
+                <!-- Форма -->
+                <div class="form-box">
+                    <h3>Напиши нам</h3>
+                    <form id="contactForm">
+                        <label>Твой имя</label>
+                        <input type="text" placeholder="Как к тебе обращаться?" required>
+
+                        <label>Электронная почта</label>
+                        <input type="email" placeholder="name@example.com" required>
+
+                        <label>Тема обращения</label>
+                        <input type="text" placeholder="Например, подбор тура">
+
+                        <label>Сообщение</label>
+                        <textarea rows="4" placeholder="Текст сообщения..."></textarea>
+
+                        <button type="submit" class="btn btn-dark">Отправить</button>
+                    </form>
+                </div>
+
+                <!-- Контакты -->
+                <div class="info-box">
+                    <h3>Контакты</h3>
+                    <div class="contact-item">
+                        <span>Телефон</span>
+                        <strong>+7 (800) 555-55-35</strong>
+                    </div>
+                    <div class="contact-item">
+                        <span>Почта</span>
+                        <strong>memora@gmail.com</strong>
+                    </div>
+                    <div class="contact-item">
+                        <span>Режим работы</span>
+                        <strong>Ежедневно, 09:00–21:00</strong>
+                    </div>
+                    <div class="contact-item small">
+                        <span>Мы на связи</span>
+                        <strong>Ответим и поможем выбрать</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="logo">Memora<br>Tours</div>
+            <p class="footer-note">Путешествия, которые запоминаются</p>
+            <p class="copyright">&copy; 2026</p>
+        </div>
+    </footer>
+
+</body>
+</html>

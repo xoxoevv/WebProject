@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memora Tours — Туры</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">Memora<br>Tours</a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="tours.html" class="active">Туры</a>
+                <a href="about.html">О компании</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <a href="tours.html" class="btn btn-dark">Подобрать тур</a>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h1>Выбери своё путешествие</h1>
+            <p class="page-sub">Подборка маршрутов для отдыха, впечатлений и новых открытий</p>
+
+            <!-- Панель фильтров (для будущего JS) -->
+            <div class="filter-panel">
+                <div class="filter-item">
+                    <span>Направление</span>
+                    <strong>Куда отправимся?</strong>
+                </div>
+                <div class="filter-item">
+                    <span>Даты</span>
+                    <strong>Любые даты</strong>
+                </div>
+                <div class="filter-item">
+                    <span>Бюджет</span>
+                    <strong>До 100 000 ₽</strong>
+                </div>
+                <button class="btn btn-dark" id="findToursBtn">Найти туры</button>
+            </div>
+
+            <h3 class="sub-title">Популярные туры</h3>
+
+            <!-- Список туров (сюда потом JS будет добавлять элементы) -->
+            <div class="tours-grid" id="toursContainer">
+                <div class="tour-card">
+                    <div class="tour-img bg-green">
+                        <div class="sun-small"></div>
+                        <div class="hill"></div>
+                    </div>
+                    <div class="tour-info">
+                        <h4>Средиземноморская сказка</h4>
+                        <span>Италия · 7 ночей</span>
+                        <div class="tour-bottom">
+                            <strong>76 000 ₽</strong>
+                            <a href="contacts.html" class="btn-small">Подробнее &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="tour-img bg-orange">
+                        <div class="sun-small"></div>
+                        <div class="hill"></div>
+                    </div>
+                    <div class="tour-info">
+                        <h4>Лазурный берег</h4>
+                        <span>Турция · 8 ночей</span>
+                        <div class="tour-bottom">
+                            <strong>58 000 ₽</strong>
+                            <a href="contacts.html" class="btn-small">Подробнее &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="tour-img bg-teal">
+                        <div class="sun-small"></div>
+                        <div class="hill"></div>
+                    </div>
+                    <div class="tour-info">
+                        <h4>Остров вдохновения</h4>
+                        <span>Бали · 10 ночей</span>
+                        <div class="tour-bottom">
+                            <strong>92 000 ₽</strong>
+                            <a href="contacts.html" class="btn-small">Подробнее &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tour-card">
+                    <div class="tour-img bg-blue">
+                        <div class="sun-small"></div>
+                        <div class="hill"></div>
+                    </div>
+                    <div class="tour-info">
+                        <h4>Горы и озёра</h4>
+                        <span>Грузия · 5 ночей</span>
+                        <div class="tour-bottom">
+                            <strong>49 000 ₽</strong>
+                            <a href="contacts.html" class="btn-small">Подробнее &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="logo">Memora<br>Tours</div>
+            <p class="footer-note">Путешествия, которые запоминаются</p>
+            <p class="copyright">&copy; 2026</p>
+        </div>
+    </footer>
+
+</body>
+</html>
